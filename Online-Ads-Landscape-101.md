@@ -33,4 +33,4 @@ I found a useful information to broaden our’s horizons.
 
 On the link below, Google illustrates very well how the online ads echosystem is made up of.
 
-_[third-party-ads](https://developers.google.com/third-party-ads)_
+_[Google Developers : Third Party Vendor and Technology Definitions](https://developers.google.com/third-party-ads)_
