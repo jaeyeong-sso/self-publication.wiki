@@ -13,5 +13,10 @@ In the early days, there used to be a trade between them directly – an adverti
 It was probably quite tough to make transaction promptly.
 
 Thus, another stakeholder appeared to juggle this case – the Advertising Agency(professional online maketer run campaigns on the behalf of advertiser), at which point the situation has become as follows.
+
+
 (A number of publisher could be considered in combination upon the advertiser’s flavor.)
+
+
+![stakeholder-introduction](https://user-images.githubusercontent.com/10162969/105156321-0509bb80-5b4f-11eb-8743-4d512aafb347.jpg)
 
