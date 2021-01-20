@@ -34,3 +34,14 @@ I found a useful information to broaden our’s horizons.
 On the link below, Google illustrates very well how the online ads echosystem is made up of.
 
 _[Google Developers : Third Party Vendor and Technology Definitions](https://developers.google.com/third-party-ads)_
+
+I strongly recommand to review the description of the each terms.
+But I think it is worth to mention on specific items especially in this article.
+
+
+The first one is the term of “Ad Server”.
+
+Even though there was no mention of ‘~for Publisher’, I think we need to understand what is difference between publisher and advertiser from an ad server role point of view.
+According to the below article, we can figure out how a couple of ad servers are collaborated.
+
+_[What is an Ad-Server ?](https://clearcode.cc/blog/what-is-an-ad-server)_
