@@ -45,3 +45,18 @@ Even though there was no mention of ‘~for Publisher’, I think we need to und
 According to the below article, we can figure out how a couple of ad servers are collaborated.
 
 _[What is an Ad-Server ?](https://clearcode.cc/blog/what-is-an-ad-server)_
+
+Before we get into the ad serving flow, I want to put together preconditions as follow.
+
+- Basically, the ads which appear on pages(i.e. website) are constantly changing.
+- Publisher owns the web server(to server web content) and ad server(to server ad by itself).
+  : Pusblisher’s ad server is known as the First-party ad server.
+- A number of the Advertiser’s ad servers (a.k.a Third-party ad server) participate in serving ads.
+
+
+Publisher’s Ad Server acts as :
+The publsher’s ad servers manages ad slots on their websites and displays ads that have been sold directly to advertisers via direct campaigns. the primary function of this ad servers is to serve thiers own ads. but when no direct campaigns are available, the ad server will server ads from SSP and Ad-Network.
+
+Advertiser’s Ad Server  acts as :
+This type of  ad server aggregates ad campaign data across the multiple publishers and then it manages and tracks these advertising campaigns over the publisher’s area. ultimately, it collects data and verifies on specific metrics, sush as impressions and clicks.
+
