@@ -60,3 +60,4 @@ The publsher’s ad servers manages ad slots on their websites and displays ads 
 Advertiser’s Ad Server  acts as :
 This type of  ad server aggregates ad campaign data across the multiple publishers and then it manages and tracks these advertising campaigns over the publisher’s area. ultimately, it collects data and verifies on specific metrics, sush as impressions and clicks.
 
+<img width="916" alt="comm-ad-servers" src="https://user-images.githubusercontent.com/10162969/105156802-a85ad080-5b4f-11eb-90d1-95be48484981.png">
