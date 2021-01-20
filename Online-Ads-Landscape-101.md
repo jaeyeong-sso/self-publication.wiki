@@ -105,4 +105,6 @@ While an advertiser couldn’t be aware of the amount what make possible to get 
 There is another ad platform for this implementation – “DoubleClick” (now, brand new product name is “Google Ad Manager”).
 The DoubliClick is the disaplay ad specialized marketplace ad flatform. becuase it occupies an over the majority of display advertisement merketshare and cover a tons of diversified media.
 
-### In conclusion, there will be happen as below, on the basis of the above all technical notions.
+**`In conclusion, there will be happen as below, on the basis of the above all technical notions.`**
+
+<img width="772" alt="adtech-terminologies" src="https://user-images.githubusercontent.com/10162969/105157076-f5d73d80-5b4f-11eb-980d-821bba1d6e4e.png">
