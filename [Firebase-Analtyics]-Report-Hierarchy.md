@@ -29,3 +29,5 @@ The characteristics of ‘Reporting (Beta)’
 * Characteristic (2).  There is additional categorization in comparison with ‘Firebase Reporting’, about “REPORTS” items.
 * Characteristic (2).  Powerful feature, “Anlaysis” (Explore > Analysis) is supported (looks like some visualization tool, TABLEAU).
    * Multiple pivot-like User Experience(a holistic-view) are offered.
+
+![Reporting-Beta](https://user-images.githubusercontent.com/10162969/105159211-29b36280-5b52-11eb-8bb2-2293f97a89b1.png)
