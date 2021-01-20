@@ -18,3 +18,15 @@ In terms of Accelerated Mobile Page topic, there is some interests on identifica
 
 > (https://github.com/ampproject/amphtml/blob/master/spec/amp-managing-user-state.md) <br>
 > [Note]. The AMP offers 'ClientID' by itself to distinquish not user but client instance.
+
+
+## Concerns
+
+* How can we support identification from web with elegant and correct way ?
+  : Without Finger Print which is initiated from User-Agent string.
+
+* How can we offer the Client ID ?
+  : By means of the centralized method like as server-side publishing ?
+
+* For more the elaborate tracking between Web banner and App runtime, the Finger Print matting technique is not enough – it just use the IP address and device info what have a mutable nature.
+  : We can go over someting like as script utilization, it means Web SDK support.
