@@ -12,3 +12,16 @@ which results in User Engagement metrics per screen in the Dashboard of Google A
 
 * New Changes Coming to Sessions and User Engagement in Analytics <br>
   [Quot]. (https://firebase.googleblog.com/2018/12/new-changes-sessions-user-engagement.html)
+
+
+## Wrap-up & Takeaways
+
+* When does "user-engagement" happen? 
+
+>     New Changes Coming to Sessions and User Engagement in Analytics
+>     These user_engagement events were typically sent when a user
+>     a) Sent your app into the background,
+>     b) Switched screens,
+>     c) Crashed, or
+>     d) Used your app for an hour.
+>     As a result, it was very common to see user_engagement events sent alongside events like app_exception or screen_view events.
