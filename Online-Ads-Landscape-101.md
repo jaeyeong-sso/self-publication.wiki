@@ -108,3 +108,12 @@ The DoubliClick is the disaplay ad specialized marketplace ad flatform. becuase 
 **`In conclusion, there will be happen as below, on the basis of the above all technical notions.`**
 
 <img width="772" alt="adtech-terminologies" src="https://user-images.githubusercontent.com/10162969/105157076-f5d73d80-5b4f-11eb-980d-821bba1d6e4e.png">
+
+[Note]. I found out the following rich document link.
+I thinks the below contexts make us to understand more deeply on digital marketing foundation, expecially.
+: journes involed in customer acquisition
+: “DoubleClick~” & “DSP vs SSP vs Ad Exchange”
+
+["A Comprehensive Guide to Digital Marketing and Analytics Every Data Science Professional Must Read"](https://www.analyticsvidhya.com/blog/2018/12/guide-digital-marketing-analytics)
+
+**End Of Post**
