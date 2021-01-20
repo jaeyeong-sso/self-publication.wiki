@@ -20,3 +20,17 @@ Thus, another stakeholder appeared to juggle this case – the Advertising Agenc
 
 ![stakeholder-introduction](https://user-images.githubusercontent.com/10162969/105156321-0509bb80-5b4f-11eb-8743-4d512aafb347.jpg)
 
+But, how to achive an above sophisticated scenario in a technical standpoint ?
+(“Programmatic Advertising” comes in.)
+
+
+
+As I cited before, “Programatics Advertising” term is known as a methodology to automate a advertising trade. thus, I’m going to say the concrete solution how dose it work well.
+It is “RTB(Real-Time Bidding)” – refers to the purchase of advertising through real-time auction.
+As you can imagine, the bidding is a most ideal way to maximize profits of not only publisher but also advertiser.
+
+I found a useful information to broaden our’s horizons.
+
+On the link below, Google illustrates very well how the online ads echosystem is made up of.
+
+_[third-party-ads](https://developers.google.com/third-party-ads)_
