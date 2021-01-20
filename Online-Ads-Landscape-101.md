@@ -67,3 +67,42 @@ Publisher’s Ad Server – How to work.
 Step. #1 : An user visits the publisher’s website and user’s browser receive the web contents which contains ad tag from the publisher’s web server.
 
 _[What are Ad Tags ?](https://headerbidding.co/ad-tag/) - "It is not just a static markup but the chunks of code snippet which could be excutabled"_
+
+Step. #2 : An ad request is sent to a publisher’s ad server to fill the empty ad slot on the page.
+
+Step. #3 : Publisher’s ad server chooses an ad campaign base on the information obtainded against an user.
+
+Step. #4 : Publisher’s ad server send back the javascript tag to the its own web server and the specific ad is displayed to an user.
+
+
+
+Advertiser’s Ad Server – How to work.
+After Step.3 there is some additional stage.
+
+Step. #3-1 : Publisher’s ad server send back the ad tag which contains the advertiser’s ad server URL
+
+Step. #4-1. advertiser’s ad server send the some snippet to publisher’s site and the ad is displayed to an user.
+
+Step. #5. At the client side, ad tag sends request to advertiser’s ad server at which point the number of impression would be crunched at the advertiser’s ad server side.
+
+
+
+The second important syntax is the difference “AD Network” and “AD Exchange”.
+
+In a nutshell, AD Network is a kind of solution which aggrigates a lot of ad inventories belong to various suppliers(i.e. publishers).
+Thanks to this, an advertiser can reach to a variety of audiences with the holistic standpoint.
+
+We can bring up some case of real – for example Google Ads.
+Google Ads servers comprehensive ad invertory over a number of publishers(themselves or a affiliated someone’s – representatively, “AdSense” ) to an advertiser, at which point the DSP implementation comes in for the advertiser’s acess.
+
+On the other hand, Google Ads is implementing  a SSP feature for the publishers. this make easy to enroll the ad inventory by a each publisher.
+
+In brief, AD Exchange is a technical platform which implements a marketplace.
+Even though, it contains the DSP and SSP implementation as well, there is fundamental diffrence with Ad Network.
+Yes, It is a transparancy and a variety.
+While an advertiser couldn’t be aware of the amount what make possible to get impression in Ad Network, he can actually go and see how much they paying directly from each supplier in a transparent manner.
+
+There is another ad platform for this implementation – “DoubleClick” (now, brand new product name is “Google Ad Manager”).
+The DoubliClick is the disaplay ad specialized marketplace ad flatform. becuase it occupies an over the majority of display advertisement merketshare and cover a tons of diversified media.
+
+### In conclusion, there will be happen as below, on the basis of the above all technical notions.
