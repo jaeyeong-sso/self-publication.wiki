@@ -17,3 +17,15 @@ The characteristics of ‘Firebase reporting’
    * User/Event count per min.
    * Top Event / Location / App version
    * Random specific user’s snapshot data
+
+<img width="932" alt="Firebase-reporting" src="https://user-images.githubusercontent.com/10162969/105158948-e527c700-5b51-11eb-8a0d-1d104346b8a0.png">
+
+
+The characteristics of ‘Reporting (Beta)’
+: I think this type of report might be a standard template because it looks marketer friendly.
+
+* Characteristic (1). It is partially identical with Firebase Analytics.
+   * Reatime / Event & Conversion / (Under the ‘Configure’ category) Audiences / User Properties / Debug View
+* Characteristic (2).  There is additional categorization in comparison with ‘Firebase Reporting’, about “REPORTS” items.
+* Characteristic (2).  Powerful feature, “Anlaysis” (Explore > Analysis) is supported (looks like some visualization tool, TABLEAU).
+   * Multiple pivot-like User Experience(a holistic-view) are offered.
