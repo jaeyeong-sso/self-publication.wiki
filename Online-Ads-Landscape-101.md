@@ -61,3 +61,9 @@ Advertiser’s Ad Server  acts as :
 This type of  ad server aggregates ad campaign data across the multiple publishers and then it manages and tracks these advertising campaigns over the publisher’s area. ultimately, it collects data and verifies on specific metrics, sush as impressions and clicks.
 
 <img width="916" alt="comm-ad-servers" src="https://user-images.githubusercontent.com/10162969/105156802-a85ad080-5b4f-11eb-90d1-95be48484981.png">
+
+Publisher’s Ad Server – How to work.
+
+Step. #1 : An user visits the publisher’s website and user’s browser receive the web contents which contains ad tag from the publisher’s web server.
+
+_[What are Ad Tags ?](https://headerbidding.co/ad-tag/) - "It is not just a static markup but the chunks of code snippet which could be excutabled"_
